@@ -1,0 +1,60 @@
+{
+  "admin": {
+    "password": "69aa9465c104e9193951b14c4abd541990c3a0b17a2711d60a8f974be2a013f7",
+    "is_admin": true,
+    "credits": 999999,
+    "guilds": [],
+    "created": 1797238209.0928166
+  },
+  "http://localhost:8080": {
+    "password": "cd297871a5e0329d33204846c7f1173ecadc497ca506f8e09ff8671e13c45c05",
+    "is_admin": false,
+    "credits": 12,
+    "guilds": [
+      {
+        "guild_id": "3107304876",
+        "clan_id": "3107304876",
+        "count": 4,
+        "region": "BD",
+        "at": 1797238231.4236343
+      },
+      {
+        "guild_id": "3107193372",
+        "clan_id": "3107193372",
+        "count": 4,
+        "region": "BD",
+        "at": 1797238382.9645648
+      }
+    ],
+    "created": 1797238218.4970176
+  },
+  "ffguild2026": {
+    "password": "5b86ced66c9f8f0842767cf90b78e4a26c848a85f52ecd24c86cdf4b270d5973",
+    "is_admin": false,
+    "credits": 99999999999999991611404,
+    "guilds": [
+      {
+        "guild_id": "3107193372",
+        "clan_id": "3107193372",
+        "count": 4,
+        "region": "BD",
+        "at": 1797243725.3573272
+      },
+      {
+        "guild_id": "3107193372",
+        "clan_id": "3107193372",
+        "count": 4,
+        "region": "BD",
+        "at": 1797244166.0641353
+      }
+    ],
+    "created": 1797238951.9044304
+  },
+  "ffbot-pro-glory": {
+    "password": "5b3aafdbc30cfd97dcbe2be07b52c8df586c92108c439f2bea3d66483dd39274",
+    "is_admin": false,
+    "credits": 20,
+    "guilds": [],
+    "created": 1797243516.82805
+  }
+}
